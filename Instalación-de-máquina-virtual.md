@@ -1,0 +1,39 @@
+# Instalación de máquina virtual
+
+Nota: Estas son instrucciones genéricas, probadas en MacOS. Otros sistemas operativos pueden requerir ajustes.
+
+1. Instalar [Virtualbox](https://www.virtualbox.org/wiki/Downloads) y [Vagrant](https://www.vagrantup.com/downloads.html).
+1. Descargar [Drupal VM](https://www.drupalvm.com/), ya sea usando el enlace directo en la página o bien clonando el repositorio de Github. En el caso de descargarlo directamente, descomprimir el archivo `zip` en alguna ubicación conocida.
+1. Instalar los plugins de vagrant `hostupdater` y `auto_network`:
+
+        vagrant plugin install vagrant-hostsupdater
+        vagrant plugin install vagrant-auto_network
+
+1. Descargar el archivo https://gist.github.com/rigoucr/9dbb29bbeca6729887729cd64a0be57c y copiarlo dentro de la carpeta de Drupal VM con el nombre `config.yml`.
+1. Editar `config.yml` y cambiar la línea 26 para indicar la carpeta compartida con la máquina virtual en la que se colocará la instalación de drupal de monitorsngr:
+
+        - local_path: ~/development/drupalvm-sites
+
+1. En una terminal, desde la carpeta de Drupal VM, ejecutar el siguiente comando:
+
+        vagrant up
+
+   Este comando instalará la máquina virtual con el sistema operativo, apache, php, PostgreSQL y todos los demás requerimientos para correr el sitio.
+
+1. Una vez que el comando anterior finalice sin errores, descargar un dump de la base de la base de datos y colocarlo en la carpeta compartida con la máquina virtual (`~/development/drupalvm-sites` por default).
+1. Ingresar a la máquina virtual por ssh, ejecutando el siguiente comando desde la carpeta de Drupal VM:
+
+        vagrant ssh
+
+1. Importar la base de datos con el siguiente comando:
+
+        sudo -u postgres psql monitorsngr < dump.sql
+
+   donde `dump.sql` es el archivo copiado en el punto anterior.
+
+1. Cierre la sesión en la máquina virtual con `exit` o presionando `Ctrl-d`.
+1. Ingrese desde la terminal al directorio compartido (`~/development/drupalvm-sites` por default) y clone la instalación de drupal:
+        
+        git clone git@github.com:PreventecUCR/monitorsngr.git
+
+1. Abra en navegador e ingrese a http://monitorsngr.dev/. Deberá ver el sitio web de Monitor SNGR.
