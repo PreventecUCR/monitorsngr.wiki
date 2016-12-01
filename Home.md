@@ -1,4 +1,4 @@
-# Welcome to the monitorsngr wiki!
+# Monitor SNGR
 
 
 Useful links
