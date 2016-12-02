@@ -2,6 +2,8 @@
 
 Nota: Estas son instrucciones genéricas, probadas en MacOS. Otros sistemas operativos pueden requerir ajustes.
 
+Instrucciones para Windows: http://docs.drupalvm.com/en/latest/other/windows/
+
 1. Instalar [Virtualbox](https://www.virtualbox.org/wiki/Downloads) y [Vagrant](https://www.vagrantup.com/downloads.html).
 1. Descargar [Drupal VM](https://www.drupalvm.com/), ya sea usando el enlace directo en la página o bien clonando el repositorio de Github. En el caso de descargarlo directamente, descomprimir el archivo `zip` en alguna ubicación conocida.
 1. Instalar los plugins de vagrant `hostupdater` y `auto_network`:
@@ -36,6 +38,6 @@ Nota: Estas son instrucciones genéricas, probadas en MacOS. Otros sistemas oper
         
         git clone git@github.com:PreventecUCR/monitorsngr.git
 
-Una vez clonado el repositorio vaya dentro de la carpeta del drupal y diríjase a `sites/default` ahí deberá encontrar el archivo `example.settings.local.inc`, realice una copia de este y peguelo en la misma ubicación pero con el nombre `settings.local.inc`, este archivo es en donde se colocaran las credenciales de la base de datos, **Nunca agregar credenciales al settings.php**
+    Una vez clonado el repositorio vaya dentro de la carpeta del Drupal y diríjase a `sites/default` ahí deberá encontrar el archivo `example.settings.local.inc`. Realice una copia de este y péguelo en la misma ubicación pero con el nombre `settings.local.inc`. En este archivo se colocarán las credenciales de la base de datos. **Nunca agregar credenciales al settings.php.**
 
 1. Abra en navegador e ingrese a http://monitorsngr.dev/. Deberá ver el sitio web de Monitor SNGR.
