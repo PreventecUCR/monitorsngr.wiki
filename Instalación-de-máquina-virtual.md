@@ -36,4 +36,6 @@ Nota: Estas son instrucciones genéricas, probadas en MacOS. Otros sistemas oper
         
         git clone git@github.com:PreventecUCR/monitorsngr.git
 
+Una vez clonado el repositorio vaya dentro de la carpeta del drupal y diríjase a `sites/default` ahí deberá encontrar el archivo `example.settings.local.inc`, realice una copia de este y peguelo en la misma ubicación pero con el nombre `settings.local.inc`, este archivo es en donde se colocaran las credenciales de la base de datos, **Nunca agregar credenciales al settings.php**
+
 1. Abra en navegador e ingrese a http://monitorsngr.dev/. Deberá ver el sitio web de Monitor SNGR.
