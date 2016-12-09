@@ -27,6 +27,10 @@ Instrucciones para Windows: http://docs.drupalvm.com/en/latest/other/windows/
 
         vagrant ssh
 
+1. Cambiar al directorio compartido dentro de la máquina virtual:
+
+        cd /var/www/drupalvm
+
 1. Importar la base de datos con el siguiente comando:
 
         sudo -u postgres psql monitorsngr < dump.sql
@@ -38,6 +42,6 @@ Instrucciones para Windows: http://docs.drupalvm.com/en/latest/other/windows/
         
         git clone git@github.com:PreventecUCR/monitorsngr.git
 
-    Una vez clonado el repositorio vaya dentro de la carpeta del Drupal y diríjase a `sites/default` ahí deberá encontrar el archivo `example.settings.local.inc`. Realice una copia de este y péguelo en la misma ubicación pero con el nombre `settings.local.inc`. En este archivo se colocarán las credenciales de la base de datos. **Nunca agregar credenciales al settings.php.**
+    Una vez clonado el repositorio vaya dentro de la carpeta del Drupal y diríjase a `sites/default` ahí deberá encontrar el archivo `default.settings.local.inc`. Realice una copia de este y péguelo en la misma ubicación pero con el nombre `settings.local.inc`. En este archivo se colocarán las credenciales de la base de datos. **Nunca agregar credenciales directamente en el settings.php.**
 
 1. Abra en navegador e ingrese a http://monitorsngr.dev/. Deberá ver el sitio web de Monitor SNGR.
