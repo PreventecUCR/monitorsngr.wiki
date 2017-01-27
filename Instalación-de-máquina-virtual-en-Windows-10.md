@@ -52,4 +52,4 @@
 
 1. Detener la maquina pero mantener los cambios que hemos hecho (Para que al apagar Windows se cierren las conexiones de la maquina virtual de manera correcta)
 
-       vagrant halt 
+        vagrant halt 
