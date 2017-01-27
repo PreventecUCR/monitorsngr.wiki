@@ -41,10 +41,15 @@
 
    donde `dump.sql` es el archivo copiado en el punto anterior.
 
-1. Cierre la sesión en la máquina virtual con `exit` o presionando `Ctrl-d`.
+1. En la raiz del sitio (cd /var/www/drupalvm) ejecute los siguientes comandos de drush
+
+        drush updb -y; drush master-scope local; drush master-execute -y; drush fra -y; drush cc all
+
+
+1. Cierre la sesión ssh en la máquina virtual atraves de PUTTY con `exit`.
 1. Ingrese desde la terminal al directorio compartido (`~/development/drupalvm-sites` por default) y clone la instalación de drupal:
         
-        git clone git@github.com:PreventecUCR/monitorsngr.git
+        git clone https://github.com/PreventecUCR/monitorsngr.git
 
     Una vez clonado el repositorio vaya dentro de la carpeta del Drupal y diríjase a `sites/default` ahí deberá encontrar el archivo `default.settings.local.inc`. Realice una copia de este y péguelo en la misma ubicación pero con el nombre `settings.local.inc`. En este archivo se colocarán las credenciales de la base de datos. **Nunca agregar credenciales directamente en el settings.php.**
 
@@ -52,4 +57,4 @@
 
 1. Detener la maquina pero mantener los cambios que hemos hecho (Para que al apagar Windows se cierren las conexiones de la maquina virtual de manera correcta)
 
-        vagrant halt 
+         vagrant halt 
