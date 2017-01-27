@@ -49,3 +49,7 @@
     Una vez clonado el repositorio vaya dentro de la carpeta del Drupal y diríjase a `sites/default` ahí deberá encontrar el archivo `default.settings.local.inc`. Realice una copia de este y péguelo en la misma ubicación pero con el nombre `settings.local.inc`. En este archivo se colocarán las credenciales de la base de datos. **Nunca agregar credenciales directamente en el settings.php.**
 
 1. Abra en navegador e ingrese a http://monitorsngr.dev/. Deberá ver el sitio web de Monitor SNGR.
+
+1. Detener la maquina pero mantener los cambios que hemos hecho (Para que al apagar Windows se cierren las conexiones de la maquina virtual de manera correcta)
+
+       vagrant halt 
