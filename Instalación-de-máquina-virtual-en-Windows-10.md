@@ -25,6 +25,7 @@
         vagrant ssh-config
 
 1. Ingresar con PUTTY a la máquina virtual por ssh, con las credenciales que se obtuvieron en el paso anterior, comúnmente: 
+
         IP Address: 127.0.0.1
         Port: 2222
         User: vagrant
