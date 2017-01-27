@@ -7,7 +7,7 @@
         vagrant plugin install vagrant-hostsupdater
         vagrant plugin install vagrant-auto_network
 
-1. Descargar el archivo https://gist.github.com/rigoucr/9dbb29bbeca6729887729cd64a0be57c y copiarlo dentro de la carpeta de Drupal VM con el nombre `config.yml`, asegurese de que realmente el archivo termine se guarde como .yml
+1. Descargar el archivo https://gist.github.com/rigoucr/9dbb29bbeca6729887729cd64a0be57c y copiarlo dentro de la carpeta de Drupal VM con el nombre `config.yml`, asegurese de que realmente el archivo se guarde como .yml
 
 1. Editar `config.yml` y cambiar la línea 26 para indicar la carpeta compartida con la máquina virtual en la que se colocará la instalación de drupal de monitorsngr:
 
@@ -24,7 +24,7 @@
 
         vagrant ssh-config
 
-1. Ingresar con PUTTY a la máquina virtual por ssh, con las credenciales, 
+1. Ingresar con PUTTY a la máquina virtual por ssh, con las credenciales que se obtuvieron en el paso anterior, comúnmente: 
         IP Address: 127.0.0.1
         Port: 2222
         User: vagrant
