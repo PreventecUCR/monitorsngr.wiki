@@ -45,6 +45,8 @@ Pasos a seguir:
 - Crear la nueva rama: para crear una nueva rama simplemente ejecutamos el comando `git checkout` con el parámetro `-b`
   `git checkout -b feature/PREV-mi-nombre-de-rama`
 
+- Para cambiar de rama: si estamos en la rama master y queremos cambiar a la rama que creamos, se utiliza el comando git checkout -b "nombre de la rama creada".
+
 
 ###Pasar mis cambios al server de git (github, preventec, etc...)
 
