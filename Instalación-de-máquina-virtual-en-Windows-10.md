@@ -41,7 +41,7 @@
 
    donde `dump.sql` es el archivo copiado en el punto anterior.
 
-1. En la raiz del sitio (cd /var/www/drupalvm) ejecute los siguientes comandos de drush
+1. En la raiz del sitio (cd /var/www/drupalvm, dentro de la carpeta del sitio drupal) ejecute los siguientes comandos de drush
 
         drush updb -y; drush master-scope local; drush master-execute -y; drush fra -y; drush cc all
 
