@@ -1,4 +1,4 @@
-Actualmente para este projecto hay repositorios de git, github y el servidor. Actualmente github se utliza para desarrollo y se suben los cambios solamente cuando estan listos al servidor.
+Actualmente para este projecto hay repositorios de git (Servidor privado dentro de la UCR), github (Público) y el servidor web (Desarrollo/Pruebas). Actualmente github se utliza para desarrollo y se suben los cambios solamente cuando estan listos al servidor pasando previamente por el Servidor git.
 
 ## Agregando otro remoto
 Asumiendo que el projecto que se clono es el de github, hay que agregar otro repositorio de git. Para hacer esto nos posicionamos en el directorio donde esta el projecto y ponemos
