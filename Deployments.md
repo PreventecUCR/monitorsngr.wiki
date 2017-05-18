@@ -3,7 +3,7 @@ Actualmente para este projecto hay repositorios de git, github y el servidor. Ac
 ## Agregando otro remoto
 Asumiendo que el projecto que se clono es el de github, hay que agregar otro repositorio de git. Para hacer esto nos posicionamos en el directorio donde esta el projecto y ponemos
 ```bash
-git remote add **upstream** <repo de git>
+git remote add upstream <repo de git>
 ```
 **upstream** es simplemente el nombre que le vamos a dar al repositorio. Tenemos que reemplazar **<repo de git>** por el url real de repositorio de git que esta en el servidor. Este paso solamente hay que hacerlo una vez por computadora.
 
