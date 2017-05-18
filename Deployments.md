@@ -8,7 +8,7 @@ git remote add upstream <repo de git>
 **upstream** es simplemente el nombre que le vamos a dar al repositorio. Tenemos que reemplazar **<repo de git>** por el url real de repositorio de git que esta en el servidor. Este paso solamente hay que hacerlo una vez por computadora.
 
 
-## Subir los cambios al servidor desde una computadora local
+## Subir los cambios al Servidor Git Privado desde una computadora local
 > Las instrucciones a continuación asumen que se siguió el [flujo de trabajo](https://github.com/PreventecUCR/monitorsngr/wiki/Flujo-de-trabajo).
 
 Primero nos posicionamos en el directorio donde esta el projecto y bajamos los cambios que estan en master
